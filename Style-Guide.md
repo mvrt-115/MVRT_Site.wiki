@@ -13,7 +13,7 @@ As a wise guy said:
 ## HTML
 
 + Use the most sematically apropriate element if possible, i.e. `<p>` for paragraphs; `<ol>`, `<ul>`, `<dl>` for ordered, unordered, and description lists, respectively; `<h1>-<h6>` for headings.
-+ Attributes should be quoted, like this: `<p class="quoted-attribute">` 
++ Attributes should be double quoted, like this: `<p class="double-quoted-attribute">` 
 + Avoid inlining JavaScript/DOM events into HTML
 + Avoid using slashes in empty elements, i.e. `<br>`, `<hr>`, `<img>`, etc.
 + use-hyphens-for-class-and-id-names
@@ -27,6 +27,7 @@ As a wise guy said:
 
 ## JavaScript
 
++ If it breaks in JSHint, it's probably wrong
 + Do not use semicolons (up to debate) except in cases specified [here](https://docs.npmjs.com/misc/coding-style)
 + When declaring functions, add a space between the function name and the `()`
 + Open curly braces go on the line where the block is declared
